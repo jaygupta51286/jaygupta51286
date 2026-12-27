@@ -38,9 +38,6 @@ Document search and question answering over enterprise knowledge bases using Lan
 
 An MCP server generator that wraps existing REST APIs into LLM-callable tools with endpoint schemas, authentication, stdio/SSE transports, and local data execution.
 
-### Geospatial Path Creation
-
-C++ and GDAL tooling for processing flight and ship telemetry, generating standardized geospatial paths, and improving emitter-location precision.
 
 ## Technical toolkit
 
@@ -66,10 +63,6 @@ C++ and GDAL tooling for processing flight and ship telemetry, generating standa
 - Consolidated fragmented services into a modular monolith, reducing deployment overhead and improving stability.
 - Led a 4-engineer team through sprint execution, code reviews, and release ownership.
 
-### National Technical Research Organisation · Software Engineering Intern
-**June 2023 - July 2023 · New Delhi, India**
-
-Worked with C++, GDAL, coordinate processing, Mercator projection, error ellipses, and standardized SHP geospatial files for flight and ship sensor paths.
 
 ## Highlights
 
@@ -81,7 +74,3 @@ Worked with C++, GDAL, coordinate processing, Mercator projection, error ellipse
 ## Let's connect
 
 I'm interested in agentic AI, enterprise platforms, developer tools, and systems that make complex workflows simpler.
-
-![Jay's GitHub stats](https://github-readme-stats.vercel.app/api?username=jaygupta51286&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jaygupta51286&layout=compact&theme=tokyonight&hide_border=true)
